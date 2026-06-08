@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}Library - Главная{% endblock %}
+
+{% block main %}
+    <h1>Hello, Book!</h1>
+    
+    <h3>Features</h3>
+    <ul>
+        {% for feature in features %}
+            <li>{{ feature }}</li>
+        {% endfor %}
+    </ul>
+    
+    <a href="/docs" class="btn btn-primary mt-3">Перейти к документации API</a>
+{% endblock %}
+
+{% block footer %}
+    {{ super() }}
+    <p>Актуальный год: {{ year }}</p>
+{% endblock %}
